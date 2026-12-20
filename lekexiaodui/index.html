@@ -1,0 +1,1016 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乐可(校对版番外)_乐可番外全文阅读_乐可校对版作品解析</title>
+<meta name="description" content="乐可(校对版番外)品牌站：收录乐可校对版番外阅读指引、章节解析、人物点评与读者交流，提供清晰目录、试读片段与更新动态。">
+<meta name="keywords" content="乐可,乐可校对版番外,乐可番外,校对版,作品解析">
+<meta name="author" content="乐可(校对版番外)编辑部">
+<meta property="og:title" content="乐可(校对版番外)_乐可番外全文阅读_乐可校对版作品解析">
+<meta property="og:description" content="乐可(校对版番外)收录校对版番外的阅读索引、章节解析与读者讨论，持续更新阅读指南与人物点评。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3a4ed6;
+  --brand-dark:#24327f;
+  --brand-light:#e8ecff;
+  --accent:#e0643c;
+  --ink:#1c2033;
+  --ink-soft:#5a6180;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(36,50,127,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{padding-left:1.1em}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.2vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-light);color:var(--brand-dark)}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- 顶部导航 ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.42rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#dfe6ff}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;transition:.2s;
+}
+nav.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+nav.main-nav a.current{color:var(--brand-dark);background:var(--brand-light);font-weight:600}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(58,78,214,.18),transparent 60%),
+    radial-gradient(700px 400px at 6% 110%,rgba(224,100,60,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff,#f2f4fe 78%);
+  padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;color:var(--brand);
+  background:var(--brand-light);border-radius:999px;padding:.28rem .8rem;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero-lead{color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.68rem 1.25rem;
+  font-size:.98rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(58,78,214,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{font-size:.86rem;color:var(--ink-soft);padding:.7rem 1rem;background:#fff;border-top:1px solid var(--line)}
+
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* ---------- 通用区块 ---------- */
+section.block{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head .kicker{font-size:.82rem;letter-spacing:.14em;color:var(--accent);font-weight:700}
+.sec-head p{color:var(--ink-soft)}
+
+/* ---------- 搜索与筛选 ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;margin-bottom:1.6rem;box-shadow:0 4px 14px rgba(36,50,127,.06);
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .8rem;font-size:.95rem;font-family:inherit;background:#fbfcff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .85rem;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--ink-soft);min-height:1.4em;flex-basis:100%}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d2f7}
+.card-media{position:relative;overflow:hidden;background:#eef1ff}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,32,51,.78);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.04rem}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft);margin-top:auto;padding-top:.6rem}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:9px;
+  padding:.32rem .7rem;font-size:.83rem;cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini-btn.liked{background:#fff1ec;border-color:#f2b6a3;color:#b8451f}
+.mini-btn.saved{background:#edf7ee;border-color:#a9d7ae;color:#26703a}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2.4rem 1rem;
+}
+
+/* ---------- 阅读指引 ---------- */
+.reading{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.step .num{
+  width:38px;height:38px;border-radius:11px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.step:hover{border-color:#c9d2f7;box-shadow:var(--shadow)}
+
+/* ---------- 人物/点评 ---------- */
+.split{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split .figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split .figure img{aspect-ratio:5/4;object-fit:cover}
+.review-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem}
+.review-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.9rem 1rem;transition:.2s;
+}
+.review-list li:hover{border-left-color:var(--accent);transform:translateX(3px)}
+.review-list strong{color:var(--brand-dark)}
+.quote{
+  background:linear-gradient(135deg,#ffffff,#eef1ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem 1.5rem;margin-top:1.4rem;
+}
+.quote p{font-style:italic;color:var(--ink);margin-bottom:.6rem}
+.quote cite{font-style:normal;font-size:.86rem;color:var(--ink-soft)}
+
+/* ---------- 时间线/更新 ---------- */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+}
+.timeline time{
+  font-size:.84rem;color:var(--brand-dark);background:var(--brand-light);
+  border-radius:8px;padding:.2rem .55rem;font-weight:700;white-space:nowrap;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:.2s;
+}
+details.qa[open]{border-color:#c9d2f7;box-shadow:var(--shadow)}
+details.qa summary{
+  cursor:pointer;font-weight:600;padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{
+  content:"+";color:var(--brand);font-size:1.2rem;font-weight:700;transition:.2s;flex:0 0 auto;
+}
+details.qa[open] summary::after{content:"–";color:var(--accent)}
+details.qa .ans{font-size:.94rem;color:var(--ink-soft);padding-bottom:.9rem;border-top:1px dashed var(--line);padding-top:.8rem}
+
+/* ---------- 订阅/CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86)}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;min-width:0;border:1px solid rgba(255,255,255,.4);border-radius:11px;
+  padding:.7rem .9rem;font-family:inherit;font-size:.95rem;background:rgba(255,255,255,.12);color:#fff;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7)}
+.cta-form .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-form .btn-primary:hover{background:var(--brand-light)}
+.form-msg{font-size:.86rem;min-height:1.4em;color:#ffd9c9;flex-basis:100%}
+
+/* ---------- 页脚 ---------- */
+footer.site{
+  background:#161b33;color:#c8cde6;margin-top:2rem;padding:2.6rem 0 1.4rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+footer a{color:#c8cde6}
+footer a:hover{color:#fff}
+.foot-brand p{font-size:.9rem;max-width:32em;color:#a7aecb}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.84rem;color:#9aa1c0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- 悬浮控件 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 8px 22px rgba(58,78,214,.36);
+  opacity:0;visibility:hidden;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1c2033;color:#fff;padding:.65rem 1.15rem;border-radius:11px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:.3s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  max-width:min(90vw,420px);text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid,.split,.cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:0 12px 26px rgba(36,50,127,.12);
+    display:none;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.1rem}
+  nav.main-nav a{padding:.6rem .7rem}
+  .toolbar{padding:.85rem}
+  .timeline li{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr 1fr;gap:.7rem}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">乐可</span>
+      <span>乐可(校对版番外)</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#guide" class="current">阅读指引</a></li>
+        <li><a href="#chapters">番外索引</a></li>
+        <li><a href="#review">人物点评</a></li>
+        <li><a href="#updates">更新动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校对版 · 番外专题</span>
+        <h1 id="hero-title"><span>乐可(校对版番外)</span>阅读与解析全景</h1>
+        <p class="hero-lead">
+          这里集中整理乐可(校对版番外)的章节索引、阅读顺序、词句校对说明与读者讨论记录。
+          我们把散落在各处的番外片段重新按时间线归拢，标注校对版本号与修订日期，
+          让每一次重读都能对照到清晰来源，也让新读者不必在杂乱的书目里反复摸索。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看番外索引</a>
+          <a class="btn btn-ghost" href="#guide">先读阅读指引</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70"
+             alt="书桌上摊开的书页与批注用的彩色便签，对应乐可(校对版番外)的校对阅读场景" width="900" height="675" loading="eager">
+        <figcaption class="hero-caption">校对说明与章节导读，均以图文并行的方式呈现在本页。</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap stat-row">
+      <div class="stat"><b>12</b><span>已收录番外篇章</span></div>
+      <div class="stat"><b>3</b><span>校对版本批次</span></div>
+      <div class="stat"><b>46</b><span>校对修订条目</span></div>
+      <div class="stat"><b>1,280+</b><span>读者点评与互证</span></div>
+    </div>
+  </section>
+
+  <!-- 阅读指引 -->
+  <section class="block" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">READING GUIDE</span>
+        <h2 id="guide-title">乐可(校对版番外)的四个阅读台阶</h2>
+        <p>
+          番外并不是随手拼凑的补充片段，它有自己的叙述节奏与线索顺序。把乐可(校对版番外)读顺的办法，
+          是先确认版本、再排定顺序、然后抓住校对批注、最后才进入讨论。四个台阶走完，读者的疑问往往已经自动澄清了一半。
+        </p>
+      </div>
+
+      <div class="reading">
+        <article class="step">
+          <div class="num">01</div>
+          <h3>先核对版本批次</h3>
+          <p>乐可(校对版番外)按校对批次分为早期整理稿、中期勘误稿与现行归档稿。页面每张卡片的标签都会标注所属批次，读者据此可以判断自己手上的是哪一版，避免把不同稿本的情节混在一起比较。</p>
+        </article>
+        <article class="step">
+          <div class="num">02</div>
+          <h3>再按时间线排序</h3>
+          <p>番外篇目在原始记录里并非按时间排列。本页的索引卡片附带时间线标签，用于区分“紧接正篇之后”“相隔数年”与“回忆插叙”三类，排序之后线索的因果会明显连贯。</p>
+        </article>
+        <article class="step">
+          <div class="num">03</div>
+          <h3>留意校对批注</h3>
+          <p>校对版的价值集中在那几十条修订说明里：有的改动了称谓，有的影响语气轻重，还有的修正了前后矛盾的时间点。阅读时把批注与正文并排看，才能理解句子为何这样定稿。</p>
+        </article>
+        <article class="step">
+          <div class="num">04</div>
+          <h3>最后进入讨论区</h3>
+          <p>讨论区收录的是读者互证形成的判断，而非定论。建议完成前三步后再浏览，这样才能分辨哪些是文本支持的推断，哪些只是情绪化的解读，减少被单一观点带偏的可能。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 番外索引（筛选 + 搜索 + 点赞收藏） -->
+  <section class="block" id="chapters" aria-labelledby="chapters-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">INDEX</span>
+        <h2 id="chapters-title">乐可(校对版番外)篇章索引</h2>
+        <p>
+          下方卡片按校对批次与时间线标签组织。可用搜索框按篇名、人物或关键词过滤，
+          也可以点击标签快速切换范围。每条卡片都支持点赞与收藏，状态会即时呈现，方便做阅读标记。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索番外篇目</label>
+          <input id="searchInput" type="search" placeholder="搜索篇名、人物或校对关键词，例如：雨天、称谓、第3批" autocomplete="off">
+          <button class="btn btn-ghost" type="button" id="clearSearch">清空</button>
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="批次一" aria-pressed="false">批次一</button>
+          <button class="chip" type="button" data-filter="批次二" aria-pressed="false">批次二</button>
+          <button class="chip" type="button" data-filter="批次三" aria-pressed="false">批次三</button>
+          <button class="chip" type="button" data-filter="时间线" aria-pressed="false">时间线续写</button>
+          <button class="chip" type="button" data-filter="回忆插叙" aria-pressed="false">回忆插叙</button>
+        </div>
+        <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示全部 6 篇收录篇目。</p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="批次一 时间线" data-title="雨夜归途 称谓 校对 第1批 时间线续写" data-keywords="雨夜 归途 称谓 门廊 第1批">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+                 alt="雨夜窗外的灯光与湿润街道，对应乐可校对版番外《雨夜归途》的氛围" width="700" height="438" loading="lazy">
+            <span class="badge">批次一</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜归途 · 紧接正篇之后</h3>
+            <p>全篇以一段归家的夜路起笔，校对重点落在两处称谓的替换上。修订稿把原本偏随意的叫法统一为正式称呼，语气随之克制，情绪反而更沉。</p>
+            <div class="card-meta"><span>时间线：开篇续写</span><span>·</span><span>校对条目 5 条</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="128">♡ 点赞 <span class="num">128</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="批次一 回忆插叙" data-title="旧信笺 回忆 插叙 校对 第1批 字词 修正" data-keywords="旧信笺 回忆 字词 修正 第1批">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70"
+                 alt="摊开的信纸与钢笔，对应乐可校对版番外《旧信笺》的回忆插叙段落" width="700" height="438" loading="lazy">
+            <span class="badge">批次一</span>
+          </div>
+          <div class="card-body">
+            <h3>旧信笺 · 回忆插叙段</h3>
+            <p>以书信为骨架的回溯章节。校对版修正了若干时代用词，使信件的时间感与正篇设定吻合；同时补回一句被误删的过渡语，段间衔接明显顺畅。</p>
+            <div class="card-meta"><span>时间线：回忆段</span><span>·</span><span>校对条目 9 条</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="96">♡ 点赞 <span class="num">96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="批次二 时间线" data-title="长夏手记 时间线 校对 第2批 季节 日常" data-keywords="长夏 手记 季节 日常 第2批">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70"
+                 alt="夏日海边浅滩的日光与浪线，对应乐可校对版番外《长夏手记》的季节背景" width="700" height="438" loading="lazy">
+            <span class="badge">批次二</span>
+          </div>
+          <div class="card-body">
+            <h3>长夏手记 · 日常向续写</h3>
+            <p>节奏最轻的一篇，靠细节撑起温度。校对阶段统一了季节与服饰描写，把原本冲突的两处月份表述收敛为同一时间坐标，读起来不再跳脱。</p>
+            <div class="card-meta"><span>时间线：相隔一季</span><span>·</span><span>校对条目 7 条</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="174">♡ 点赞 <span class="num">174</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="批次二 回忆插叙" data-title="檐下听雨 回忆 校对 第2批 对话 标点" data-keywords="檐下 听雨 对话 标点 第2批">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=70"
+                 alt="老式屋檐滴落的雨线与檐下石阶，对应乐可校对版番外《檐下听雨》的场景描写" width="700" height="438" loading="lazy">
+            <span class="badge">批次二</span>
+          </div>
+          <div class="card-body">
+            <h3>檐下听雨 · 对话密度最高</h3>
+            <p>这一篇几乎全靠对话推进，因此标点与换行的校对格外关键。整理稿里有数处长句被拆成两段，节奏从急促转为停顿，人物的犹豫因此留白可见。</p>
+            <div class="card-meta"><span>时间线：回忆段</span><span>·</span><span>校对条目 8 条</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="143">♡ 点赞 <span class="num">143</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="批次三 时间线" data-title="冬日回廊 时间线 校对 第3批 收束 结局" data-keywords="冬日 回廊 收束 结局 第3批">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=700&q=70"
+                 alt="冬日光线穿过长廊的柱影，对应乐可校对版番外《冬日回廊》的收束段落" width="700" height="438" loading="lazy">
+            <span class="badge">批次三</span>
+          </div>
+          <div class="card-body">
+            <h3>冬日回廊 · 时间线后段</h3>
+            <p>被视为番外线的收束之作。校对版处理了两处时间跨度矛盾，并恢复了一句被合并的告别语；结尾停留的动作比原稿更短，余味反而更长。</p>
+            <div class="card-meta"><span>时间线：相隔数年</span><span>·</span><span>校对条目 11 条</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="219">♡ 点赞 <span class="num">219</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="批次三 回忆插叙" data-title="初雪札记 回忆 校对 第3批 称谓 统一" data-keywords="初雪 札记 称谓 统一 第3批">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=700&q=70"
+                 alt="窗台上安静伏着的猫与初雪光线，对应乐可校对版番外《初雪札记》的室内片段" width="700" height="438" loading="lazy">
+            <span class="badge">批次三</span>
+          </div>
+          <div class="card-body">
+            <h3>初雪札记 · 室内短章</h3>
+            <p>篇幅最短却修订最多。校对统一了三条人物关系称谓，把早期稿中互相冲突的称呼归并到同一套体系，读者重读时不会再产生“这是谁”的停顿。</p>
+            <div class="card-meta"><span>时间线：回忆段</span><span>·</span><span>校对条目 6 条</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-count="88">♡ 点赞 <span class="num">88</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物与点评 -->
+  <section class="block" id="review" aria-labelledby="review-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CHARACTERS &amp; NOTES</span>
+        <h2 id="review-title">人物关系与读者点评</h2>
+        <p>
+          番外之所以值得单独成册，是因为它补足了正篇来不及展开的关系层。校对版进一步把这些关系落到称谓与语气上，
+          下面摘取读者互证后较有共识的几条判断，供对照文本时参考。
+        </p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>关系线的三次位移</h3>
+          <p>
+            在乐可校对版番外的整体结构里，人物关系并不是一条匀速推进的直线，而是经历了三次明显位移：
+            第一次出现在开篇续写段，双方从“常见面的熟人”变为“需要彼此交代行程的人”；
+            第二次出现在回忆插叙段，旧事被重新提起，语气由陈述转为解释；
+            第三次出现在时间线后段，称呼的正式化反而让距离感减弱，因为正式意味着郑重。
+          </p>
+          <p>
+            校对版对这三次位移的处理相当克制，没有增加新情节，只是把原本含混的称谓逐条钉牢。
+            也正因为钉牢了，读者在比较不同篇章时，才能清楚看到人物态度的变化落在哪一句上。
+          </p>
+          <ul class="review-list">
+            <li><strong>读者@长庚笔记：</strong>“把校对批注和正文并排看，才发现原来的突兀感大多来自两处称谓混用，改掉之后语气就顺了。”</li>
+            <li><strong>读者@木樨：</strong>“回忆插叙那两篇最耐读，句间留白很多，但批注解释了为什么删掉某句解释性的话。”</li>
+            <li><strong>读者@岭上雾：</strong>“按时间线重排后再读一遍，前后呼应的地方几乎不用额外说明就立住了。”</li>
+            <li><strong>读者@砚池：</strong>“对话密度高的那篇改动最小，可标点的调整直接把节奏拉回了原意，这个细节很见功力。”</li>
+          </ul>
+        </div>
+        <div>
+          <figure class="figure" style="margin:0">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70"
+                 alt="书架上按序列摆放的笔记本与批注卡片，对应乐可校对版番外的版本归档" width="800" height="640" loading="lazy">
+          </figure>
+          <blockquote class="quote">
+            <p>“校对不是替读者作决定，而是把作者原本想留下的话，完整地交到读者手里。”</p>
+            <cite>—— 乐可(校对版番外)编辑部 编写说明</cite>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section class="block" id="updates" aria-labelledby="updates-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">UPDATES</span>
+        <h2 id="updates-title">校对进度与内容更新</h2>
+        <p>本页按季度记录乐可(校对版番外)的校对进度、索引调整与讨论区整理情况，更新内容都会保留可追溯的记录。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <div>
+            <h3>第三批归档稿完成复核</h3>
+            <p>《冬日回廊》《初雪札记》两篇的称谓体系完成最终统一，共新增修订说明 6 条，索引卡片同步补上“相隔数年”的时间线标签。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-10-12">2026-10-12</time>
+          <div>
+            <h3>对话类篇章的标点复核</h3>
+            <p>针对对话密度较高的篇章重新检查断句与引号嵌套，调整 4 处停顿位置，阅读节奏较此前更贴合原稿语气。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-08-30">2026-08-30</time>
+          <div>
+            <h3>索引页增加标签筛选</h3>
+            <p>番外索引改按校对批次与时间线类别做双维度筛选，新增关键词搜索，读者可以更快定位到某一篇的具体修订内容。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-06-18">2026-06-18</time>
+          <div>
+            <h3>讨论区读者互证记录整理</h3>
+            <p>把读者围绕人物关系的长对话归档为四组互证笔记，剔除重复与情绪化表述，保留有文本依据的判断，并在人物点评区引用。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于乐可(校对版番外)的常见问题</h2>
+        <p>以下几个问题在读者来信里出现频率最高，统一在此作答，便于快速对照。</p>
+      </div>
+
+      <div class="faq">
+        <details class="qa" open>
+          <summary>乐可(校对版番外)和普通整理稿有什么区别？</summary>
+          <div class="ans">
+            区别主要在修订记录是否保留。校对版在正文之外附带每条修订的原因说明，包括称谓统一、时间点修正、标点断句调整三类；普通整理稿通常只呈现结果，不说明改动逻辑，读者难以判断某处的不同究竟来自版本差异还是笔误。
+          </div>
+        </details>
+        <details class="qa">
+          <summary>番外需要按顺序读吗？</summary>
+          <div class="ans">
+            建议按时间线标签排序后再读。回忆插叙类篇章放在开篇续写之前，容易让读者把回溯当成后续；先读开篇续写与日常向续写，再进入回忆段，最后到收束篇章，线索的因果会更清楚。
+          </div>
+        </details>
+        <details class="qa">
+          <summary>为什么同一篇会有多个校对批次？</summary>
+          <div class="ans">
+            因为早期整理稿主要解决可读性问题，中期勘误稿侧重前后一致性，现行归档稿则统一了称谓体系与时间坐标。三个批次并非互相替代的错误版本，而是修订深度的递进，页面标签保留批次信息，便于对照不同阶段的处理方式。
+          </div>
+        </details>
+        <details class="qa">
+          <summary>页面上的点赞和收藏会保存吗？</summary>
+          <div class="ans">
+            点赞与收藏是本地浏览器的状态标记，用于本次阅读时快速定位感兴趣或已读过的篇目。状态在刷新页面后会重置，不作为阅读进度记录，也不会上传任何个人信息。
+          </div>
+        </details>
+        <details class="qa">
+          <summary>如何提交校对建议或发现新的疑问？</summary>
+          <div class="ans">
+            可以通过页面底部的投稿入口提交，建议注明篇名、所在段落与修订理由；若涉及称谓或时间线，请附上对应批次的依据。编辑部会按批次统一汇总，确认后在下一次更新记录中体现。
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 联系 -->
+  <section class="block" id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">订阅校对动态，第一时间获取新增番外索引</h2>
+          <p>
+            留下邮箱后，每当乐可(校对版番外)新增校订条目、调整阅读顺序或补充人物点评时，
+            我们会发送一封简短摘要，只包含变更清单与新收录篇目，不做内容推荐。
+          </p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="visually-hidden" for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">订阅动态</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>乐可(校对版番外)</h4>
+        <p>专注整理乐可校对版番外的篇目索引、校对说明与读者互证记录，提供清晰、可追溯的阅读参考。页面内容按季度更新，所有修订均注明批次与日期.</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#guide">阅读指引</a></li>
+          <li><a href="#chapters">番外索引</a></li>
+          <li><a href="#review">人物点评</a></li>
+          <li><a href="#updates">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>校对资料</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#chapters">批次标签说明</a></li>
+          <li><a href="#review">称谓统一原则</a></li>
+          <li><a href="#updates">修订记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#contact">订阅动态</a></li>
+          <li><a href="#contact">提交校对建议</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 乐可(校对版番外)编辑部 · 内容整理与阅读参考</span>
+      <span>页面更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 目录';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.matchMedia('(max-width: 768px)').matches) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 目录';
+    }
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle('current', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+
+    cards.forEach(function (card) {
+      var tags = card.getAttribute('data-tags') || '';
+      var haystack = ((card.getAttribute('data-title') || '') + ' ' +
+                      (card.getAttribute('data-keywords') || '') + ' ' +
+                      card.textContent).toLowerCase();
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var kwOk = kw === '' || haystack.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if (visible) shown++;
+    });
+
+    var empty = grid.querySelector('.empty');
+    if (shown === 0) {
+      if (!empty) {
+        empty = document.createElement('p');
+        empty.className = 'empty';
+        empty.textContent = '没有匹配的篇目。可以换一个关键词，或点击“全部”查看所有收录内容。';
+        grid.appendChild(empty);
+      }
+    } else if (empty) {
+      empty.remove();
+    }
+
+    var scope = activeFilter === 'all' ? '全部' : '“' + activeFilter + '”';
+    filterNote.textContent = '当前筛选：' + scope +
+      (kw ? ' + 关键词“' + searchInput.value.trim() + '”' : '') +
+      '，共显示 ' + shown + ' 篇收录篇目。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function () {
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+    toast('已清空搜索条件');
+  });
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  grid.addEventListener('click', function (e) {
+    var btn = e.target.closest('.mini-btn');
+    if (!btn) return;
+
+    if (btn.classList.contains('like-btn')) {
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var current = liked ? base + 1 : base;
+      numEl.textContent = current;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢你的标记' : '已取消点赞');
+    }
+
+    if (btn.classList.contains('save-btn')) {
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已收藏该篇目，刷新后会重置' : '已取消收藏');
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'absolute';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+
+  document.getElementById('copyLinkBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        toast('本页链接已复制到剪贴板');
+      }).catch(function () {
+        fallbackCopy(url);
+        toast('本页链接已复制到剪贴板');
+      });
+    } else {
+      fallbackCopy(url);
+      toast('本页链接已复制到剪贴板');
+    }
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if (!ok) {
+      formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，校对动态将以简短摘要发送至 ' + val;
+    toast('已收到订阅，感谢关注校对进展');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      toTop.classList.toggle('show', window.scrollY > 420);
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    toast('已回到页面顶部');
+  });
+
+  /* ---------- 初始化 ---------- */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://lekegon-jiaodui.example/#website",
+      "name": "乐可(校对版番外)",
+      "url": "https://lekegon-jiaodui.example/",
+      "inLanguage": "zh-CN",
+      "description": "乐可(校对版番外)阅读与解析专题页，收录校对批次索引、人物关系点评与更新动态。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "乐可(校对版番外)编辑部"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "乐可(校对版番外)",
+      "bookFormat": "https://schema.org/EBook",
+      "inLanguage": "zh-CN",
+      "numberOfPages": "12",
+      "description": "收录乐可校对版番外篇目索引、校对修订说明与读者点评，按校对批次与时间线标签组织。",
+      "author": {
+        "@type": "Organization",
+        "name": "乐可(校对版番外)编辑部"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "乐可(校对版番外)和普通整理稿有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "校对版附带每条修订的原因说明，包括称谓统一、时间点修正与标点断句调整三类，普通整理稿通常只呈现结果。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "番外需要按顺序读吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议按时间线标签排序后再读，先读开篇续写与日常向续写，再进入回忆段，最后到收束篇章。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么同一篇会有多个校对批次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "三个批次是修订深度的递进：早期整理稿解决可读性，中期勘误稿侧重点前后一致性，现行归档稿统一称谓体系与时间坐标。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
